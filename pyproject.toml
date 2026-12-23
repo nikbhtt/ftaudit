@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ftaudit"
+version = "0.1.0"
+description = "Audit chat fine-tuning JSONL before training: schema and role order, token lengths, duplicates and conflicting answers, PII, label imbalance and train/eval leakage"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+ftaudit = "ftaudit.cli:main"
+
+[tool.setuptools]
+packages = ["ftaudit"]
